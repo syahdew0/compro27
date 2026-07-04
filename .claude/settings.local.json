@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /c/code/compro27 2>/dev/null; echo \"---\"; ls /c/code/ 2>/dev/null | head -50)",
+      "Read(//c/code//**)"
+    ]
+  }
+}
